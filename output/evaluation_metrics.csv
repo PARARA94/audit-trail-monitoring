@@ -1,0 +1,2 @@
+seed,train_windows,calibration_windows,test_windows,test_events,threshold,precision,recall,f1,false_positive_rate,tn,fp,fn,tp
+42,1400,280,420,2540,0.6619711657255728,0.6956521739130435,0.7619047619047619,0.7272727272727273,0.058823529411764705,336,21,15,48
