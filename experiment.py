@@ -18,7 +18,7 @@ def generate(seed=SEED, n_train=100, n_cal=20, n_test=30, days=14, anomaly_rate=
             uid+=1
             user=f'USR{uid:04d}'
             home=f'DEV{uid:04d}'
-            app='M-Paspor' if uid%2 else 'Mobile JKN'
+            app='Aplikasi-Simulasi-A' if uid%2 else 'Aplikasi-Simulasi-B'
             typical_hour=int(rng.integers(7,12))
             for day in range(days):
                 scenario=0

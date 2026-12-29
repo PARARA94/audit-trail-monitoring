@@ -1,6 +1,6 @@
 # Audit Trail Anomaly Detection Prototype
 
-This is a synthetic, offline proof of concept. It does not connect to M-Paspor or Mobile JKN, and does not implement biometric authentication.
+This is a synthetic, offline proof of concept. It does not connect to any government application and does not implement biometric authentication. The two source labels (`Aplikasi-Simulasi-A` and `Aplikasi-Simulasi-B`) are fictional simulation identifiers only.
 
 ## Run
 ```bash
